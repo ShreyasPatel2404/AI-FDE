@@ -1,0 +1,5 @@
+echo "Hello from Linux!"
+echo "Welcome to Bash scripting."
+echo "Current user: $(whoami)"
+echo "Current directory: $(pwd)"
+echo "Current date: $(date)"
