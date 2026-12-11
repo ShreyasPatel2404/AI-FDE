@@ -1,0 +1,36 @@
+Assignment 1: API & Python Fundamentals
+1. cURL
+- Learn the basics of curl and use it to call APIs from the command line.
+Practice GET, POST, PUT and DELETE requests against your own endpoints (assumed).
+
+2. FastAPI
+- Set up a basic FastAPI application.
+- Explore the auto-generated Swagger documentation at /docs.
+- Expose your endpoints under the /api prefix.
+
+3. Python practice
+- Solve problems using strings and arrays (lists).
+- Practice list comprehensions and dict comprehensions.
+-----------------------------------------------------
+
+Assignment 2: Python Student Data Management (File-based DB)
+
+Storage: Choose one format: JSON, TXT or CSV.
+
+Data model, Student:
+
+- Field Description
+- id Unique identifier
+- roll_no Roll number
+- name Student name
+- email Email address
+- phone Phone number
+
+API layer:
+- Expose these operations through /api endpoints.
+- Follow the RESTful pattern:
+    POST /api/students 
+    GET /api/students
+    GET /api/students/{id}
+    PUT /api/students/{id} 
+    DELETE /api/students/{id}
