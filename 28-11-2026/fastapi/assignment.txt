@@ -1,0 +1,11 @@
+# import, path issue in python
+# sys.path, Path(parent)
+# > circular import issue
+# python assignment
+
+# Create a notebook and call server apis using request library
+
+# TASK-2
+# GIT > Basics
+# SQL > [Postgres DB / MYSQL] --> DBMS [max - window fuction, sub-query]
+# MONGO-DB_ATLAS (optional) --> python SDK
