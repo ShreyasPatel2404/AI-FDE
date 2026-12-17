@@ -1,0 +1,26 @@
+1. Setting > 
+Windows : Ctrl + Shift + P | F1
+Macos : Cmd + Shift + P | ?
+
+Windows > C:\Monal\Work\uv-env\uv-FDE-1\Scripts\python.exe
+MacOS : /Users/username/Work/uv-env/uv-FDE-1/bin/python
+
+2. Generate the default launch.json
+2.1 left nav bar > run and debug > Create a launch.json file > Python Debugger > Python File
+
+> .vscode\launch.json
+
+version > Version of the launch configuration schema
+configurations > debugging config , list of configuration
+name > Name shown in Run and Debug dropdown
+type > debugpy identifies the Python debugger
+request > launch : start a new process
+program > ${file} : currently active editor file
+console > integratedTerminal : Where program output appears
+
+> edit the config to add "python", "cwd"
+
+> bottom nav make sure the uv environment is the one you selected
+
+> breakpoint is never ignore
+
